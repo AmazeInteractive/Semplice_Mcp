@@ -46,3 +46,7 @@ Front-end tech: none — this is a developer tool with no public UI (the token l
 - Always write **both** `_semplice_content` postmeta **and** the `wp_semplice_revisions` 'Latest Version' row — the frontend reads the revisions table, not postmeta.
 - Send JSON/HTML base64-encoded; `wp_slash()` before `update_post_meta()`. Verify every write with a server-side byte comparison.
 - Only safe text/value changes go through the bridge. Structural edits go through the Semplice editor.
+
+---
+
+© 2026 Amaze Interactive LLC; SunRhythms Designs. All rights reserved.
